@@ -79,6 +79,7 @@
     "@emotion/utils": "^1.4.2",
     "@floating-ui/react": "^0.27.16",
     "@shikijs/transformers": "^3.12.2",
+    "@storybook/addon-vitest": "10.2.0-beta.0",
     "@tabler/icons-react": "^3.34.1",
     "@tiptap/core": "^3.3.1",
     "@tiptap/extension-bubble-menu": "^3.3.1",
